@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>حجز طاولة - OffWhite</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function validateForm() {
+            const name = document.forms["resForm"]["name"].value;
+            if(name == "") { alert("الاسم مطلوب"); return false; }
+            return true;
+        }
+    </script>
+</head>
+<body>
+    <h1>احجز طاولتك</h1>
+    <form name="resForm" action="reservation.php" method="POST" onsubmit="return validateForm()">
+        الاسم: <input type="text" name="name"><br>
+        الايميل: <input type="email" name="email"><br>
+        الهاتف: <input type="text" name="phone"><br>
+        التاريخ: <input type="date" name="date"><br>
+        الوقت: <input type="time" name="time"><br>
+        عدد الضيوف: <input type="number" name="guests" min="1"><br>
+        <input type="submit" value="احجز الآن">
+    </form>
+</body>
+</html>

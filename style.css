@@ -1,0 +1,269 @@
+/* إعدادات عامة */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+    
+    background-color: #faf9f7;
+    color: #3d3d3d;
+    min-height: 100vh;
+    line-height: 1.7;
+}
+
+/* الهيدر */
+header {
+    
+    background: linear-gradient(135deg, #e8e6e1, #d4d0c8);
+    padding: 35px 0;
+    text-align: center;
+    color: #4a4540;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 38px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+/* التنقل */
+nav {
+    margin-top: 25px;
+}
+
+.nav-btn {
+    background-color: rgba(74, 69, 64, 0.08);
+    color: #4a4540;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    margin: 0 10px;
+    display: inline-block;
+    transition: all 0.35s ease;
+    backdrop-filter: blur(8px);
+    border: 1.5px solid rgba(74, 69, 64, 0.15);
+    font-size: 15px;
+}
+
+.nav-btn:hover {
+    background-color: #fff;
+    color: #2d2a27;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* القسم الترحيبي */
+.welcome {
+    max-width: 850px;
+    margin: 60px auto;
+    text-align: center;
+    background: #ffffff;
+    padding: 60px 50px;
+    border-radius: 20px;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f2f0ec;
+}
+
+.welcome h2 {
+    font-size: 32px;
+    color: #4a4540;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+    font-weight: 500;
+}
+
+/* خط تزييني تحت العنوان */
+.welcome h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, #d4d0c8, #bfbab0);
+    margin: 15px auto 0;
+    border-radius: 3px;
+}
+
+.welcome p {
+    font-size: 18px;
+    color: #5a5a5a;
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* النماذج */
+form {
+    background: #ffffff;
+    max-width: 480px;
+    margin: 50px auto;
+    padding: 45px 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f2f0ec;
+}
+
+form label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 10px;
+    color: #4a4540;
+    font-size: 15px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="time"],
+input[type="number"] {
+    width: 100%;
+    padding: 14px 18px;
+    margin: 0 0 25px 0;
+    border: 1.5px solid #e8e6e1;
+    border-radius: 12px;
+    font-size: 15px;
+    background-color: #fdfcfb;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+    color: #3d3d3d;
+}
+
+input:focus {
+    outline: none;
+    border-color: #bfbab0;
+    background-color: #fff;
+    box-shadow: 0 0 0 4px rgba(191, 186, 176, 0.1);
+}
+
+/* زر الإرسال */
+input[type="submit"] {
+    width: 100%;
+    background: linear-gradient(135deg, #d4d0c8, #bfbab0);
+    color: #3d3d3d;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+    letter-spacing: 0.5px;
+}
+
+input[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    background: linear-gradient(135deg, #c9c5bd, #b0aba1);
+}
+
+/* الجداول */
+table { 
+    width: 92%; 
+    max-width: 1100px;
+    border-collapse: separate; 
+    border-spacing: 0;
+    margin: 60px auto;
+    background: #fff;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.05);
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #f2f0ec;
+}
+
+th, td { 
+    padding: 20px 25px; 
+    text-align: center; 
+    font-size: 15px;
+    border-bottom: 1px solid #f7f6f3;
+}
+
+th {
+    background: linear-gradient(135deg, #f7f6f3, #efede8);
+    color: #4a4540;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:nth-child(even) {
+    background: #fdfcfb;
+}
+
+tr:hover {
+    background: #f7f6f3;
+}
+
+/* الفوتر */
+footer {
+    text-align: center;
+    padding: 35px 0;
+    background: linear-gradient(135deg, #e8e6e1, #d4d0c8);
+    color: #5a5550;
+    margin-top: 100px;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+/* ===== صفحة عرض الحجوزات ===== */
+.reservations-page {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f2f0ec;
+}
+
+.reservations-page h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #4a4540;
+    font-size: 28px;
+    font-weight: 500;
+}
+
+/* أزرار التعديل والحذف */
+.reservations-page a {
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-block;
+    transition: all 0.3s ease;
+    margin: 0 4px;
+}
+
+/* زر التعديل */
+.reservations-page a.edit {
+    background: linear-gradient(135deg, #d4d0c8, #bfbab0);
+    color: #3d3d3d;
+}
+
+.reservations-page a.edit:hover {
+    background: linear-gradient(135deg, #c9c5bd, #b0aba1);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* زر الحذف */
+.reservations-page a.delete {
+    background: linear-gradient(135deg, #d4837d, #c47269);
+    color: #fff;
+}
+
+.reservations-page a.delete:hover {
+    background: linear-gradient(135deg, #c9756f, #b5655c);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(196, 114, 105, 0.3);
+}
